@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-updated: 2026-09-01
+updated: 2026-12-02
 ---
 
 # CodeBuild-hosted GitHub Actions runner
@@ -36,7 +36,7 @@ AWS CodeBuildの`general1.small`（$0.005/分）とGitHub Actions Linuxランナ
 - GitHub Actions Marketplaceのエコシステムがそのまま使え、`buildspec.yml`のシェルスクリプトで自前実装していた処理を既存Actionに置き換えられる
 - ログ・実行状況がGitHub Actions UIに統一され、AWSコンソールにサインインしなくても開発者が確認できる
 - IAM Role、Secrets Manager、VPCなどAWSネイティブな仕組みをランナー側からそのまま使える
-- OIDCの仕組みはAWS以外のクラウド/サービスにも同じやり方で広げられる
+- [[oidc-federation]]の仕組みはAWS以外のクラウド/サービスにも同じやり方で広げられる
 
 ## デメリット・制約
 

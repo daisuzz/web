@@ -28,31 +28,30 @@ const AboutPage: React.FC<PageProps> = ({location}) => {
             structuredData={PERSON_STRUCTURED_DATA}
         >
             <section className={style.hero}>
-                <p className={style.heroLabel}>$ whoami</p>
                 <h1 className={style.heroTitle}>Daisaku Suzuki</h1>
                 <div className={style.heroLinks}>
-                    <a href="https://github.com/daisuzz">&rarr; github</a>
-                    <a href="https://www.linkedin.com/in/daisuzz/">&rarr; linkedin</a>
-                    <a href="https://x.com/daisuzz">&rarr; x</a>
-                    <a href="https://www.instagram.com/_daisuzz_frtg/">&rarr; instagram</a>
+                    <a href="https://github.com/daisuzz">GitHub</a>
+                    <a href="https://www.linkedin.com/in/daisuzz/">LinkedIn</a>
+                    <a href="https://x.com/daisuzz">X</a>
+                    <a href="https://www.instagram.com/_daisuzz_frtg/">Instagram</a>
                 </div>
             </section>
 
             <section id="about" className={style.about}>
-                <p className={style.aboutLabel}># about</p>
+                <h2 className={style.aboutLabel}>About</h2>
                 <div className={style.aboutGrid}>
                     <div>
-                        <span className={style.aboutFieldLabel}>stack</span>
+                        <span className={style.aboutFieldLabel}>Stack</span>
                         <br/>
                         Kotlin, Java, Spring Boot
                     </div>
                     <div>
-                        <span className={style.aboutFieldLabel}>role</span>
+                        <span className={style.aboutFieldLabel}>Role</span>
                         <br/>
                         Dev team lead (30+), Scrum Master
                     </div>
                     <div>
-                        <span className={style.aboutFieldLabel}>interests</span>
+                        <span className={style.aboutFieldLabel}>Interests</span>
                         <br/>
                         DDD, DevEx, Software Design
                     </div>

@@ -53,7 +53,7 @@ const NotesIndexPage: React.FC<PageProps<object, NotesIndexPageContext>> = ({pag
             <NotesLayout nav={nav}>
             <div className={style.wrap}>
                 <div className={style.breadcrumb}>
-                    <Link to="/">~/</Link> / notes
+                    <Link to="/">Home</Link> / Notes
                 </div>
                 <h1 className={style.title}>Notes</h1>
                 <div className={style.tagsLink}>
@@ -77,7 +77,7 @@ const NotesIndexPage: React.FC<PageProps<object, NotesIndexPageContext>> = ({pag
                                     className={style.pageLink}
                                     style={currentPage <= 1 ? {visibility: "hidden"} : undefined}
                                 >
-                                    &larr; prev
+                                    &larr; 前へ
                                 </Link>
                                 <span className={style.pageStatus}>{currentPage} / {numPages}</span>
                                 <Link
@@ -85,7 +85,7 @@ const NotesIndexPage: React.FC<PageProps<object, NotesIndexPageContext>> = ({pag
                                     className={style.pageLink}
                                     style={currentPage >= numPages ? {visibility: "hidden"} : undefined}
                                 >
-                                    next &rarr;
+                                    次へ &rarr;
                                 </Link>
                             </nav>
                         )}

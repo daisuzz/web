@@ -25,7 +25,7 @@ const NoteTagPage: React.FC<PageProps<object, NoteTagPageContext>> = ({pageConte
             <NotesLayout nav={nav}>
             <div className={style.wrap}>
                 <div className={style.breadcrumb}>
-                    <Link to="/notes/">~/notes</Link> / <Link to="/notes/tags/">tags</Link> / {tag}
+                    <Link to="/notes/">Notes</Link> / <Link to="/notes/tags/">Tags</Link> / {tag}
                 </div>
                 <h1 className={style.title}>#{tag}</h1>
 
@@ -41,7 +41,7 @@ const NoteTagPage: React.FC<PageProps<object, NoteTagPageContext>> = ({pageConte
                 </ul>
 
                 <div className={style.backLink}>
-                    <Link to="/notes/tags/">&larr; back to tags</Link>
+                    <Link to="/notes/tags/">&larr; タグ一覧へ</Link>
                 </div>
             </div>
             </NotesLayout>

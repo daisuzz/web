@@ -11,7 +11,7 @@ const Header: React.FC = () => {
     return (
         <header className={style.header}>
             <div className={style.inner}>
-                <Link to="/" className={style.brand} onClick={closeMenu}>~/daisuzz.dev</Link>
+                <Link to="/" className={style.brand} onClick={closeMenu}>Daisaku Suzuki</Link>
                 <button
                     type="button"
                     className={style.menuButton}
@@ -45,9 +45,9 @@ const Header: React.FC = () => {
                     </svg>
                 </button>
                 <nav className={isMenuOpen ? `${style.nav} ${style.navOpen}` : style.nav}>
-                    <Link to="/" onClick={closeMenu}>writing</Link>
-                    <Link to="/notes/" onClick={closeMenu}>notes</Link>
-                    <Link to="/about" onClick={closeMenu}>about</Link>
+                    <Link to="/" onClick={closeMenu}>Writing</Link>
+                    <Link to="/notes/" onClick={closeMenu}>Notes</Link>
+                    <Link to="/about" onClick={closeMenu}>About</Link>
                     <a
                         href="/rss.xml"
                         target="_blank"

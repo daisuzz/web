@@ -66,12 +66,12 @@ const PostPage: React.FC<PageProps<object, PostPageContext>> = ({pageContext, lo
         >
             <div className={style.wrap}>
                 <div className={style.breadcrumb}>
-                    <Link to="/">~/writing</Link> / {post.slug}
+                    <Link to="/">Writing</Link> / {post.slug}
                 </div>
                 <article className={style.article}>
                     <div className={style.meta}>
                         <time>{post.date}</time>
-                        <span className={style.tag}>site</span>
+                        <span className={style.tag}>Blog</span>
                     </div>
                     <h1 className={style.title}>{post.title}</h1>
 
@@ -102,7 +102,7 @@ const PostPage: React.FC<PageProps<object, PostPageContext>> = ({pageContext, lo
                     })}
 
                     <div className={style.backLink}>
-                        <Link to="/">&larr; back to writing</Link>
+                        <Link to="/">&larr; 記事一覧へ</Link>
                     </div>
                 </article>
             </div>

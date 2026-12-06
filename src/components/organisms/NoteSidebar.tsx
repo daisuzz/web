@@ -176,7 +176,7 @@ const NoteSidebar: React.FC<Props> = ({nav, currentSlug}) => {
                 }}
             >
                 <div className={style.head}>
-                    <Link to="/notes/" className={style.headLink}>~/notes</Link>
+                    <Link to="/notes/" className={style.headLink}>Notes</Link>
                     <Link to="/notes/tags/" className={style.headSub}>#tags</Link>
                     <button
                         type="button"

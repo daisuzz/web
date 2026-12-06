@@ -32,7 +32,7 @@ Gatsby 5 + TypeScriptで構築された個人サイト/ブログで、静的ア�
 
 ### スタイリングとテーマ
 
-CSS Modules（`*.module.css`。型定義が生成されていないため `import * as style from "./X.module.css"` の直前に `// @ts-ignore` を付けてimportしている）と、MUIの `ThemeProvider`/`CssBaseline` を組み合わせている。`src/assets/theme.ts` は単一のダークテーマをハードコードしており（このコードベースにライトモードやテーマ切り替えは存在しない）、パレットをCSSカスタムプロパティ（`--color-*`）として公開し、各 `.module.css` がそれを参照している——新しいスタイルを書く際も色をハードコードせずこの変数を再利用すること。
+CSS Modules（`*.module.css`。型定義が生成されていないため `import * as style from "./X.module.css"` の直前に `// @ts-ignore` を付けてimportしている）と、MUIの `ThemeProvider`/`CssBaseline` を組み合わせている。`src/assets/theme.ts` は単一のライトテーマ（白背景＋黒文字＋リンク色1色のシンプルな配色）をハードコードしており（このコードベースにダークモードやテーマ切り替えは存在しない）、パレットをCSSカスタムプロパティ（`--color-*`）、フォントを `--font-sans`（本文、システムフォント）/`--font-mono`（コードのみ）として公開し、各 `.module.css` がそれを参照している——新しいスタイルを書く際も色をハードコードせずこの変数を再利用すること。ターミナル風の装飾（`$`・`#`・`~/` などのプロンプト記法、全面等幅フォント、大文字＋字間広めのラベル）は意図的に廃止しているので再導入しないこと。
 
 ### headタグ / SEO
 

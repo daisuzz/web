@@ -5,7 +5,7 @@
 
 .breadcrumb {
     padding: 28px 0 0;
-    font-size: 12px;
+    font-size: 13px;
     color: var(--color-dim);
 }
 
@@ -14,14 +14,15 @@
 }
 
 .title {
-    font-size: 26px;
-    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.3;
+    font-weight: 700;
     color: var(--color-heading);
     margin: 20px 0 8px;
 }
 
 .tagsLink {
-    font-size: 12.5px;
+    font-size: 14px;
     margin: 0 0 28px;
 }
 
@@ -66,9 +67,9 @@
 }
 
 .itemTitle {
-    font-size: 15px;
+    font-size: 17px;
     color: var(--color-heading);
-    font-weight: 500;
+    font-weight: 600;
 }
 
 .itemTitle:hover {
@@ -80,19 +81,16 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
-    margin-top: 8px;
-    font-size: 12px;
+    margin-top: 6px;
+    font-size: 13px;
     color: var(--color-muted);
 }
 
 .tag {
-    color: var(--color-accent);
-    border: 1px solid var(--color-border-strong);
-    border-radius: 3px;
-    padding: 1px 7px;
-    font-size: 11px;
+    color: var(--color-muted);
+    font-size: 13px;
 }
 
 .tag:hover {
-    border-color: var(--color-accent);
+    color: var(--color-accent);
 }

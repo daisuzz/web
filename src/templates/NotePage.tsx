@@ -73,7 +73,7 @@ const NotePage: React.FC<PageProps<object, NotePageContext>> = ({pageContext, lo
             <NotesLayout nav={nav} currentSlug={note.slug}>
             <div className={style.wrap}>
                 <div className={style.breadcrumb}>
-                    <Link to="/notes/">~/notes</Link> / {note.slug}
+                    <Link to="/notes/">Notes</Link> / {note.slug}
                 </div>
                 <article className={style.article}>
                     <div className={style.meta}>
@@ -146,7 +146,7 @@ const NotePage: React.FC<PageProps<object, NotePageContext>> = ({pageContext, lo
 
                     {note.backlinks.length > 0 && (
                         <div className={style.backlinks}>
-                            <h2 className={style.backlinksTitle}>🔗 リンクされているノート</h2>
+                            <h2 className={style.backlinksTitle}>このノートを参照しているノート</h2>
                             <ul className={style.backlinksList}>
                                 {note.backlinks.map((b) => (
                                     <li key={b.slug}>
@@ -158,7 +158,7 @@ const NotePage: React.FC<PageProps<object, NotePageContext>> = ({pageContext, lo
                     )}
 
                     <div className={style.backLink}>
-                        <Link to="/notes/">&larr; back to notes</Link>
+                        <Link to="/notes/">&larr; ノート一覧へ</Link>
                     </div>
                 </article>
             </div>

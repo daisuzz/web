@@ -46,7 +46,7 @@ const NotePage: React.FC<PageProps<object, NotePageContext>> = ({pageContext, lo
             },
             author: {
                 "@type": "Person",
-                name: "Daisaku Suzuki",
+                name: "daisuzz",
                 url: SITE_URL,
             },
         },

@@ -37,7 +37,7 @@ const config: GatsbyConfig = {
     // gatsby-plugin-sitemap, gatsby-plugin-feedの設定
     siteMetadata: {
         title: `daisuzz.dev`,
-        description: `Daisaku Suzukiの個人サイト。Kotlin/Java/TypeScriptを中心とした技術ブログ記事とプロフィールを掲載。`,
+        description: `Kotlin/Java/TypeScriptを中心とした技術ブログ。`,
         siteUrl: `https://daisuzz.dev/`,
     },
     plugins: [

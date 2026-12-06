@@ -42,7 +42,7 @@ const PostPage: React.FC<PageProps<object, PostPageContext>> = ({pageContext, lo
             },
             author: {
                 "@type": "Person",
-                name: "Daisaku Suzuki",
+                name: "daisuzz",
                 url: SITE_URL,
             },
         },

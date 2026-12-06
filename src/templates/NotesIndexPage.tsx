@@ -46,7 +46,7 @@ const NotesIndexPage: React.FC<PageProps<object, NotesIndexPageContext>> = ({pag
     return (
         <Layout
             pageTitle="Notes"
-            description="Daisaku Suzukiの個人ノート一覧。相互リンクとタグで整理された走り書き集。"
+            description="個人ノート一覧。相互リンクとタグで整理された走り書き集。"
             path={location.pathname}
             noindex
         >

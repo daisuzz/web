@@ -8,7 +8,7 @@ import * as style from "./Layout.module.css";
 
 const SITE_URL = "https://daisuzz.dev"
 const SITE_NAME = "daisuzz.dev"
-const DEFAULT_DESCRIPTION = "Daisaku Suzukiの個人サイト。Kotlin/Java/TypeScriptを中心とした技術ブログとプロフィールを掲載。"
+const DEFAULT_DESCRIPTION = "Kotlin/Java/TypeScriptを中心とした技術ブログ。"
 const DEFAULT_IMAGE = "/og-image.png"
 
 interface Props {

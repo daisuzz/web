@@ -6,7 +6,7 @@ const Footer: React.FC = () => {
     return (
         <footer className={style.footer}>
             <div className={style.inner}>
-                <span>© {new Date().getFullYear()} Daisaku Suzuki</span>
+                <span>© {new Date().getFullYear()} daisuzz.dev</span>
                 <a href="#top">ページの先頭へ</a>
             </div>
         </footer>

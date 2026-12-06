@@ -40,7 +40,7 @@ CSS Modules（`*.module.css`。型定義が生成されていないため `impor
 
 ### デプロイ
 
-`.github/workflows/deploy-cloudflare-workers.yml` が `main` へのpushのたびに `npm run build` を実行し、`public/` ディレクトリをCloudflare Workersの静的アセットとしてデプロイする。それに加えて毎日1回のcronでも実行される——これはコードに変更がなくてもQiita/Hatenaのライブコンテンツを最新化するための仕組み。`preview-cloudflare-workers.yml` はPRブランチをプレビューURLにデプロイする。本番へのアクセスはCloudflareのエッジで日本・アメリカからのトラフィックのみに制限されており、プレビューURLはCloudflare Accessで保護されている。本番の `/notes` 配下も、Gatsbyが出力する `/page-data/notes/...` を含めてCloudflare Accessで保護している（詳細は `README.md` を参照）。このためヘッダーなどnotes外からnotesへのリンクは、page-dataの先読み・クライアント遷移が未認証時に失敗しないよう、Gatsbyの `<Link>` ではなく通常の `<a>` にしている。
+`.github/workflows/deploy-cloudflare-workers.yml` が `main` へのpushのたびに `npm run build` を実行し、`public/` ディレクトリをCloudflare Workersの静的アセットとしてデプロイする。それに加えて毎日1回のcronでも実行される——これはコードに変更がなくてもQiita/Hatenaのライブコンテンツを最新化するための仕組み。`preview-cloudflare-workers.yml` はPRブランチをプレビューURLにデプロイする。本番へのアクセスはCloudflareのエッジで日本・アメリカからのトラフィックのみに制限されており、プレビューURLはCloudflare Accessで保護されている。本番の `/notes` 配下も、Gatsbyが出力する `/page-data/notes/...` を含めてCloudflare Accessで保護している（詳細は `README.md` を参照）。notesは本人専用のため、ヘッダーなどnotes外のページからnotesへのリンクは置いていない（本人はURLを直接開く）。もし置く場合は、page-dataの先読み・クライアント遷移が未認証時に失敗しないよう、Gatsbyの `<Link>` ではなく通常の `<a>` にすること。
 
 ## Notesの設計原則と運用ガイドライン
 

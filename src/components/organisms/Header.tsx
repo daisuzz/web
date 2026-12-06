@@ -46,8 +46,6 @@ const Header: React.FC = () => {
                 </button>
                 <nav className={isMenuOpen ? `${style.nav} ${style.navOpen}` : style.nav}>
                     <Link to="/" onClick={closeMenu}>Writing</Link>
-                    {/* notesはCloudflare Accessで保護しているため、Gatsbyの<Link>によるpage-dataの先読み・クライアント遷移を避けて通常の遷移にする */}
-                    <a href="/notes/" onClick={closeMenu}>Notes</a>
                     <a
                         href="/rss.xml"
                         target="_blank"

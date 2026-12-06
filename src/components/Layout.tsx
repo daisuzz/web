@@ -8,7 +8,7 @@ import * as style from "./Layout.module.css";
 
 const SITE_URL = "https://daisuzz.dev"
 const SITE_NAME = "daisuzz.dev"
-const DEFAULT_DESCRIPTION = "Daisaku Suzukiの個人サイト。Kotlin/Java/TypeScriptを中心とした技術ブログとプロフィールを掲載。"
+const DEFAULT_DESCRIPTION = "Kotlin/Java/TypeScriptを中心とした技術ブログ。"
 const DEFAULT_IMAGE = "/og-image.png"
 
 interface Props {
@@ -59,12 +59,6 @@ const Layout: React.FC<Props> = ({
             <meta name="twitter:title" content={title}/>
             <meta name="twitter:description" content={description}/>
             <meta name="twitter:image" content={imageUrl}/>
-            <link rel="preconnect" href="https://fonts.googleapis.com"/>
-            <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/>
-            <link
-                href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
-                rel="stylesheet"
-            />
             {structuredData && (
                 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(structuredData)}}/>
             )}

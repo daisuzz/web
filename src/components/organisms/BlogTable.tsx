@@ -26,6 +26,7 @@ interface Post extends ExternalBlog {
 
 const VISIBLE_COUNT = 10
 const FILTERS: Filter[] = ["all", "site", "hatena", "qiita"]
+const FILTER_LABEL: Record<Filter, string> = {all: "All", site: "Blog", hatena: "Hatena", qiita: "Qiita"}
 const SOURCE_LABEL: Record<Source, string> = {hatena: "Hatena", qiita: "Qiita", site: "Blog"}
 const TAG_STYLE: Record<Source, string> = {hatena: style.tagHatena, qiita: style.tagQiita, site: style.tagSite}
 
@@ -53,7 +54,7 @@ const BlogTable: React.FC<BlogArticleTableProps> = ({qiitaBlogs, hatenaBlogs, si
     return (
         <section id="writing" className={style.section}>
             <div className={style.sectionHeader}>
-                <h1 className={style.heading}># writing ({posts.length})</h1>
+                <h1 className={style.heading}>Writing</h1>
                 <div className={style.filters}>
                     {FILTERS.map((f) => (
                         <button
@@ -62,7 +63,7 @@ const BlogTable: React.FC<BlogArticleTableProps> = ({qiitaBlogs, hatenaBlogs, si
                             onClick={() => selectFilter(f)}
                             className={f === filter ? `${style.chip} ${style.chipActive}` : style.chip}
                         >
-                            {f}
+                            {FILTER_LABEL[f]}
                         </button>
                     ))}
                 </div>
@@ -95,7 +96,7 @@ const BlogTable: React.FC<BlogArticleTableProps> = ({qiitaBlogs, hatenaBlogs, si
 
             <div className={style.toggleWrap}>
                 <button type="button" className={style.toggle} onClick={() => setExpanded((v) => !v)}>
-                    {expanded ? "collapse" : `show all (${filtered.length})`}
+                    {expanded ? "閉じる" : `すべて表示（${filtered.length}件）`}
                 </button>
             </div>
         </section>

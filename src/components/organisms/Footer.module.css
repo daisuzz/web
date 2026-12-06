@@ -5,10 +5,16 @@
 .inner {
     max-width: 1120px;
     margin: 0 auto;
-    padding: 22px 40px;
+    padding: 28px 40px;
     display: flex;
     justify-content: space-between;
-    font-size: 11px;
+    font-size: 13px;
     color: var(--color-dim);
     box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+    .inner {
+        padding: 24px 20px;
+    }
 }

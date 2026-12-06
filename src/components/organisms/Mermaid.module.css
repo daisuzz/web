@@ -1,8 +1,8 @@
 .wrapper {
     margin: 0 0 24px;
     padding: 16px;
-    border: 1px solid var(--color-border-strong);
-    border-radius: 5px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
     background: var(--color-code-bg);
     overflow-x: auto;
     min-height: 40px;

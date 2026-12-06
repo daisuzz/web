@@ -40,7 +40,7 @@ const NoteTagsIndexPage: React.FC<PageProps<object, NoteTagsIndexPageContext>> =
             <NotesLayout nav={nav}>
             <div className={style.wrap}>
                 <div className={style.breadcrumb}>
-                    <Link to="/notes/">~/notes</Link> / tags
+                    <Link to="/notes/">Notes</Link> / Tags
                 </div>
                 <h1 className={style.title}>Tags</h1>
 

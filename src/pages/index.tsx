@@ -59,7 +59,7 @@ const IndexPage: React.FC<PageProps<Queries.IndexPageQuery>> = ({data, location}
     return (
         <Layout
             pageTitle="Writing"
-            description="Daisaku Suzukiの技術ブログ記事一覧。Blog / Hatena / Qiitaの投稿をまとめて掲載。"
+            description="技術ブログ記事一覧。Blog / Hatena / Qiitaの投稿をまとめて掲載。"
             path={location.pathname}
         >
             <BlogTable qiitaBlogs={qiitaBlogs} hatenaBlogs={hatenaBlogs} sitePosts={sitePosts}/>

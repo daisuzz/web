@@ -1,6 +1,6 @@
 # daisuzz.dev
 
-Daisaku Suzuki（daisuzz）の個人サイト
+daisuzz の個人サイト
 
 [Gatsby](https://www.gatsbyjs.com/) で構築し、[Cloudflare Workers](https://workers.cloudflare.com/) にデプロイしています。
 

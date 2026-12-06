@@ -9,7 +9,7 @@ const Header: React.FC = () => {
     const closeMenu = () => setIsMenuOpen(false);
 
     return (
-        <header className={style.header}>
+        <header className={isMenuOpen ? `${style.header} ${style.headerMenuOpen}` : style.header}>
             <div className={style.inner}>
                 <Link to="/" className={style.brand} onClick={closeMenu}>daisuzz.dev</Link>
                 <button
@@ -46,7 +46,6 @@ const Header: React.FC = () => {
                 </button>
                 <nav className={isMenuOpen ? `${style.nav} ${style.navOpen}` : style.nav}>
                     <Link to="/" onClick={closeMenu}>Writing</Link>
-                    <Link to="/notes/" onClick={closeMenu}>Notes</Link>
                     <a
                         href="/rss.xml"
                         target="_blank"

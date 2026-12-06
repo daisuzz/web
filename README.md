@@ -17,6 +17,7 @@ daisuzz の個人サイト
 
 - 本番: CloudflareのWAF Custom Rulesで、日本・アメリカ以外の国（`ip.geoip.country`）からのアクセスをエッジ側でブロックしています。Workerが起動する前に弾かれるため、Workersのリクエスト数は消費しません。
 - プレビュー: PRごとのプレビューURL・ベースの`workers.dev`URLはCloudflare Accessで保護しており、認証済みの本人以外はアクセスできません。こちらもAccessの認証チェックがWorker起動前に行われるため、未認証アクセスはWorkersのリクエスト数を消費しません。
+- notes: 本番の`/notes`配下は個人用のため、Cloudflare Accessで本人以外アクセスできないようにしています。Gatsbyはページのデータを`/page-data/notes/...`にも出力するので、保護対象は`daisuzz.dev/notes*`と`daisuzz.dev/page-data/notes*`の2つです。
 
 ## セットアップ
 

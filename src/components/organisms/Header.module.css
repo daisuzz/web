@@ -70,6 +70,12 @@
 }
 
 @media (max-width: 640px) {
+    /* notesページではサイドバーのモバイル用バー(z-index: 30)がヘッダー直下に重なるため、
+       メニューを開いている間だけヘッダーをそれより前面に出す */
+    .headerMenuOpen {
+        z-index: 35;
+    }
+
     .inner {
         padding: 0 20px;
     }
